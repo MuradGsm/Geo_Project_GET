@@ -1,6 +1,15 @@
 from logging.config import fileConfig
 from app.core.conf import settings
 from app.core.database import Base
+
+from app.models.user import User  
+from app.models.product_category import ProductCategory  
+from app.models.product import Product, ProductPhoto  
+from app.models.package import Package, PackageItem  
+from app.models.project import Project, ProjectPhoto
+from app.models.about import AboutUs
+from app.models.contact import ContcatRequest
+
 from sqlalchemy import engine_from_config
 from sqlalchemy import pool
 
